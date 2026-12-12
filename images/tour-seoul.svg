@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="sky8" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3b82f6"/><stop offset="100%" stop-color="#fce7f3"/></linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#sky8)"/>
+  <path d="M0 295 Q180 220 360 270 T600 250 L600 400 L0 400 Z" fill="#334155"/>
+  <rect x="293" y="95" width="14" height="165" fill="#f8fafc"/>
+  <rect x="270" y="120" width="60" height="22" rx="6" fill="#ee1d23"/>
+  <polygon points="300,55 304,95 296,95" fill="#e2e8f0"/>
+  <g fill="#f9a8d4" opacity="0.9">
+    <circle cx="110" cy="270" r="38"/><circle cx="150" cy="285" r="32"/><circle cx="485" cy="265" r="42"/><circle cx="530" cy="285" r="34"/>
+  </g>
+  <rect x="24" y="24" width="110" height="30" rx="15" fill="#ee1d23"/>
+  <text x="79" y="44" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#ffffff">SEOUL</text>
+</svg>

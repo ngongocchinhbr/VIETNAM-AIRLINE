@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f97316"/><stop offset="50%" stop-color="#fbbf24"/><stop offset="100%" stop-color="#fef3c7"/></linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#sky2)"/>
+  <circle cx="300" cy="185" r="56" fill="#fef08a" opacity="0.9"/>
+  <path d="M0 245 L600 245 L600 400 L0 400 Z" fill="#0ea5e9"/>
+  <path d="M0 255 Q300 275 600 255 L600 400 L0 400 Z" fill="#0284c7" opacity="0.5"/>
+  <path d="M35 245 L95 140 L165 245 Z" fill="#1e293b" opacity="0.75"/>
+  <path d="M135 245 L210 115 L295 245 Z" fill="#0f172a" opacity="0.8"/>
+  <path d="M355 245 L430 130 L510 245 Z" fill="#1e293b" opacity="0.75"/>
+  <path d="M475 245 L540 155 L600 245 Z" fill="#0f172a" opacity="0.85"/>
+  <g transform="translate(260,295)">
+    <path d="M0 15 L95 15 L80 32 L12 32 Z" fill="#7c2d12"/>
+    <path d="M32 15 L32 -28 L68 12 Z" fill="#ee1d23"/>
+    <path d="M15 15 L15 -16 L30 12 Z" fill="#ffffff"/>
+  </g>
+  <rect x="24" y="24" width="125" height="30" rx="15" fill="#ee1d23"/>
+  <text x="86" y="44" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#ffffff">ĐÀ NẴNG</text>
+</svg>

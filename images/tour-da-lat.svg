@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="sky3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#60a5fa"/><stop offset="100%" stop-color="#e0f2fe"/></linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#sky3)"/>
+  <circle cx="110" cy="85" r="34" fill="#fde047"/>
+  <path d="M0 240 L150 135 L310 240 Z" fill="#64748b" opacity="0.5"/>
+  <path d="M220 240 L395 110 L580 240 Z" fill="#475569" opacity="0.65"/>
+  <path d="M0 265 Q180 230 360 265 T600 250 L600 400 L0 400 Z" fill="#16a34a"/>
+  <path d="M0 305 Q200 275 400 315 T600 295 L600 400 L0 400 Z" fill="#15803d"/>
+  <g fill="#065f46">
+    <polygon points="80,295 105,220 130,295"/><polygon points="120,305 142,235 164,305"/>
+    <polygon points="465,300 490,215 515,300"/><polygon points="505,310 530,235 555,310"/>
+  </g>
+  <ellipse cx="300" cy="355" rx="180" ry="26" fill="#38bdf8" opacity="0.8"/>
+  <rect x="24" y="24" width="110" height="30" rx="15" fill="#ee1d23"/>
+  <text x="79" y="44" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#ffffff">ĐÀ LẠT</text>
+</svg>

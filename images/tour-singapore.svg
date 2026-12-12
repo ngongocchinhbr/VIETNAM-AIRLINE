@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="sky6" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1e3a8a"/><stop offset="65%" stop-color="#7c3aed"/><stop offset="100%" stop-color="#f472b6"/></linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#sky6)"/>
+  <path d="M0 280 L600 280 L600 400 L0 400 Z" fill="#0f172a"/>
+  <rect x="175" y="135" width="38" height="145" fill="#cbd5e1"/><rect x="235" y="135" width="38" height="145" fill="#e2e8f0"/><rect x="295" y="135" width="38" height="145" fill="#cbd5e1"/>
+  <path d="M150 135 L360 135 Q390 125 405 110 L145 122 Z" fill="#f8fafc"/>
+  <rect x="75" y="160" width="55" height="120" fill="#334155"/><rect x="435" y="150" width="65" height="130" fill="#1e293b"/>
+  <circle cx="515" cy="185" r="42" stroke="#fde047" stroke-width="4" fill="none"/>
+  <rect x="24" y="24" width="135" height="30" rx="15" fill="#ee1d23"/>
+  <text x="91" y="44" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#ffffff">SINGAPORE</text>
+</svg>

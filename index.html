@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vietjet — Đặt Vé Máy Bay & Tour Du Lịch Trọn Gói</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/variables.css" />
+  <link rel="stylesheet" href="./css/main.css" />
+  <link rel="stylesheet" href="./css/pages.css" />
+</head>
+<body>
+  <header class="site-header" id="site-header"></header>
+
+  <main>
+    <!-- Hero & Search Flight Section -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-top">
+          <div class="hero-eyebrow">✈ Bay khắp Việt Nam & Quốc tế cùng Vietjet</div>
+          <h1 class="hero-title">Khởi đầu hành trình mơ ước với <span>giá vé tốt nhất</span></h1>
+          <p class="hero-desc">
+            Tìm kiếm hàng trăm chuyến bay mỗi ngày và khám phá các gói tour du lịch trọn gói minh bạch, dễ dàng đặt chỗ.
+          </p>
+        </div>
+
+        <form class="search-box" id="home-search-form" novalidate>
+          <div class="trip-type-tabs" role="tablist" aria-label="Loại vé">
+            <button type="button" class="trip-tab active" data-trip-type="roundtrip">
+              ⇄ Vé khứ hồi
+            </button>
+            <button type="button" class="trip-tab" data-trip-type="oneway">
+              → Vé một chiều
+            </button>
+          </div>
+          <input type="hidden" id="search-trip-type" name="tripType" value="roundtrip" />
+
+          <div class="search-grid">
+            <div class="form-field">
+              <label for="search-from">Điểm xuất phát</label>
+              <select id="search-from" name="from" class="form-control" required></select>
+            </div>
+
+            <button type="button" class="swap-btn" id="swap-route-btn" title="Đổi điểm đi và điểm đến" aria-label="Đổi điểm đi và điểm đến">
+              ⇄
+            </button>
+
+            <div class="form-field">
+              <label for="search-to">Điểm đến</label>
+              <select id="search-to" name="to" class="form-control" required></select>
+            </div>
+
+            <div class="form-field">
+              <label for="search-depart-date">Ngày đi</label>
+              <input type="date" id="search-depart-date" name="departDate" class="form-control" required />
+            </div>
+
+            <div class="form-field" id="return-date-field">
+              <label for="search-return-date">Ngày về</label>
+              <input type="date" id="search-return-date" name="returnDate" class="form-control" />
+            </div>
+
+            <button type="submit" class="btn btn-primary search-submit-btn">
+              Tìm Kiếm
+            </button>
+          </div>
+
+          <div class="form-error-msg" id="search-error-msg" role="alert"></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Featured 8 Tours Section -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Tour Du Lịch Nổi Bật</h2>
+            <p class="section-subtitle">8 hành trình trọn gói được yêu thích nhất kèm vé máy bay khứ hồi</p>
+          </div>
+          <a href="tours.html" class="section-link">Xem tất cả tour →</a>
+        </div>
+
+        <div class="tours-grid-4" id="featured-tours-grid"></div>
+      </div>
+    </section>
+
+    <!-- Partner Airlines Section -->
+    <section class="section section-subtle">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Các Hãng Hàng Không Đối Tác</h2>
+            <p class="section-subtitle">Nhấn vào logo hãng bay để lọc nhanh danh sách chuyến bay tương ứng</p>
+          </div>
+          <a href="flights.html" class="section-link">Tất cả chuyến bay →</a>
+        </div>
+
+        <div class="airlines-grid" id="home-airlines-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="./js/data/airlines.js"></script>
+  <script src="./js/data/tours.js"></script>
+  <script src="./js/cart.js"></script>
+  <script src="./js/common.js"></script>
+  <script src="./js/pages/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="sky7" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#fef3c7"/></linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#sky7)"/>
+  <circle cx="470" cy="110" r="45" fill="#fde047" opacity="0.8"/>
+  <path d="M0 285 L600 285 L600 400 L0 400 Z" fill="#0369a1"/>
+  <g fill="#b45309">
+    <polygon points="150,285 180,150 210,285"/><polygon points="235,285 275,105 315,285"/><polygon points="335,285 365,160 395,285"/>
+  </g>
+  <polygon points="275,80 282,115 268,115" fill="#fbbf24"/>
+  <rect x="130" y="255" width="290" height="30" fill="#78350f"/>
+  <path d="M70 335 L195 335 L180 350 L85 350 Z" fill="#ee1d23"/>
+  <rect x="24" y="24" width="125" height="30" rx="15" fill="#ee1d23"/>
+  <text x="86" y="44" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#ffffff">BANGKOK</text>
+</svg>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Giỏ Hàng — Vietjet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/variables.css" />
+  <link rel="stylesheet" href="./css/main.css" />
+  <link rel="stylesheet" href="./css/pages.css" />
+</head>
+<body>
+  <header class="site-header" id="site-header"></header>
+
+  <section class="page-banner">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Trang chủ</a>
+        <span>/</span>
+        <strong>Giỏ hàng</strong>
+      </nav>
+      <h1>Giỏ Hàng Của Bạn</h1>
+      <p>Xem lại các chuyến bay và tour du lịch bạn đã chọn trước khi xác nhận đặt chỗ.</p>
+    </div>
+  </section>
+
+  <main class="container detail-container" id="cart-page-root"></main>
+
+  <!-- Simulated Checkout Modal -->
+  <div class="modal-backdrop" id="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-modal-title">
+    <div class="modal-card">
+      <h2 id="checkout-modal-title" style="margin-top: 0;">Thông tin đặt chỗ</h2>
+      <p style="color: var(--text-secondary); font-size: 0.92rem;">
+        Nhập thông tin liên hệ để hoàn tất giữ chỗ (chế độ mô phỏng client-side).
+      </p>
+      <form id="checkout-form" style="display: flex; flex-direction: column; gap: 12px;">
+        <div class="form-field">
+          <label for="cust-name">Họ và tên hành khách</label>
+          <input type="text" id="cust-name" class="form-control" placeholder="Nguyễn Văn A" required />
+        </div>
+        <div class="form-field">
+          <label for="cust-phone">Số điện thoại</label>
+          <input type="tel" id="cust-phone" class="form-control" placeholder="0901 234 567" required />
+        </div>
+        <div class="form-field">
+          <label for="cust-email">Email nhận vé điện tử</label>
+          <input type="email" id="cust-email" class="form-control" placeholder="email@example.com" required />
+        </div>
+        <div style="display: flex; gap: 10px; justify-content: flex-end; margin-top: 8px;">
+          <button type="button" class="btn btn-ghost" id="close-checkout-modal">Hủy</button>
+          <button type="submit" class="btn btn-primary">Xác nhận đặt chỗ</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="./js/cart.js"></script>
+  <script src="./js/common.js"></script>
+  <script src="./js/pages/cart.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" width="240" height="64">
+  <rect width="240" height="64" fill="none"/>
+  <g transform="translate(8,10)">
+    <path d="M22 4 C32 4 40 12 42 22 C35 19 29 19 22 22 C27 15 26 9 22 4 Z" fill="#F5A623"/>
+    <path d="M18 10 C10 18 8 30 14 40 C20 34 26 31 36 32 C26 28 20 21 18 10 Z" fill="#1D2B53"/>
+    <path d="M8 38 L40 38 L35 43 L12 43 Z" fill="#F5A623"/>
+  </g>
+  <text x="58" y="31" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="700" letter-spacing="0.8" fill="#1D2B53">SINGAPORE</text>
+  <text x="58" y="47" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="600" letter-spacing="2.2" fill="#C98A1B">AIRLINES</text>
+</svg>

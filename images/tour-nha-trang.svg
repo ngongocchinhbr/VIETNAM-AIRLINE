@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="sky5" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0ea5e9"/><stop offset="100%" stop-color="#e0f2fe"/></linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#sky5)"/>
+  <circle cx="105" cy="90" r="38" fill="#fde047"/>
+  <path d="M0 245 Q220 225 420 245 T600 235 L600 400 L0 400 Z" fill="#06b6d4"/>
+  <path d="M0 300 Q240 275 450 315 L600 295 L600 400 L0 400 Z" fill="#fef3c7"/>
+  <path d="M380 245 Q460 175 560 245 Z" fill="#0f766e" opacity="0.8"/>
+  <g transform="translate(360,175)" stroke="#ee1d23" stroke-width="3" fill="none">
+    <line x1="0" y1="0" x2="0" y2="115"/><line x1="120" y1="0" x2="120" y2="115"/>
+    <path d="M-20 12 Q60 -8 140 12" stroke="#1e293b" stroke-width="2"/>
+    <rect x="48" y="8" width="24" height="18" rx="4" fill="#ee1d23" stroke="none"/>
+  </g>
+  <rect x="24" y="24" width="135" height="30" rx="15" fill="#ee1d23"/>
+  <text x="91" y="44" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#ffffff">NHA TRANG</text>
+</svg>

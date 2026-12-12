@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="sky10" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#fef9c3"/></linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#sky10)"/>
+  <path d="M0 255 L600 255 L600 400 L0 400 Z" fill="#0284c7"/>
+  <ellipse cx="300" cy="300" rx="135" ry="42" fill="#0ea5e9"/>
+  <rect x="282" y="210" width="36" height="65" fill="#92400e"/>
+  <polygon points="274,210 300,185 326,210" fill="#b45309"/>
+  <rect x="288" y="175" width="24" height="16" fill="#92400e"/>
+  <polygon points="282,175 300,158 318,175" fill="#ee1d23"/>
+  <path d="M40 315 Q120 265 200 315 Z" fill="#15803d"/><path d="M410 315 Q490 260 565 315 Z" fill="#166534"/>
+  <rect x="24" y="24" width="110" height="30" rx="15" fill="#ee1d23"/>
+  <text x="79" y="44" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#ffffff">HÀ NỘI</text>
+</svg>

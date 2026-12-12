@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#38bdf8"/><stop offset="65%" stop-color="#bae6fd"/><stop offset="100%" stop-color="#fef3c7"/></linearGradient>
+    <linearGradient id="sea1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0284c7"/><stop offset="100%" stop-color="#0ea5e9"/></linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#sky1)"/>
+  <circle cx="470" cy="95" r="42" fill="#fde047" opacity="0.9"/>
+  <path d="M0 240 Q150 210 300 235 T600 225 L600 400 L0 400 Z" fill="url(#sea1)"/>
+  <path d="M0 265 Q180 245 360 270 T600 255 L600 400 L0 400 Z" fill="#0369a1" opacity="0.35"/>
+  <path d="M0 320 Q160 295 340 330 T600 315 L600 400 L0 400 Z" fill="#fde68a"/>
+  <path d="M40 240 Q110 185 180 240 Z" fill="#0f766e" opacity="0.85"/>
+  <path d="M120 240 Q210 195 270 240 Z" fill="#115e59" opacity="0.75"/>
+  <g transform="translate(88,240)" stroke="#14532d" stroke-width="4" fill="none">
+    <path d="M0 80 Q-12 35 -5 0"/><path d="M-5 0 Q-30 -15 -42 5" stroke="#15803d" stroke-width="5"/><path d="M-5 0 Q20 -18 35 2" stroke="#15803d" stroke-width="5"/><path d="M-5 0 Q-5 -25 12 -28" stroke="#16a34a" stroke-width="5"/>
+  </g>
+  <g transform="translate(465,248) scale(0.9)" fill="#ffffff">
+    <path d="M0 20 L65 20 L55 34 L10 34 Z" fill="#ee1d23"/>
+    <path d="M28 20 L28 -18 L48 16 Z" fill="#ffffff" opacity="0.95"/>
+  </g>
+  <rect x="24" y="24" width="120" height="30" rx="15" fill="#ee1d23"/>
+  <text x="84" y="44" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#ffffff">PHÚ QUỐC</text>
+</svg>
